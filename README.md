@@ -30,8 +30,8 @@ https://arxiv.org/abs/2410.21845
 
 8. [2503.00779] Phantom: Training Robots Without Robots Using Only Human Videos
 
-1. Titans
-https://arxiv.org/abs/2501.00663
+1. Sleep
+https://arxiv.org/pdf/2606.03979
 2. TTT (Test-Time Training)
 https://arxiv.org/abs/2407.04620
 3. TRM (Tiny Recursion Model)
