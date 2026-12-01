@@ -33,12 +33,13 @@ https://arxiv.org/abs/2410.21845
 1. Sleep
 https://arxiv.org/pdf/2606.03979
 2. TTT (Test-Time Training)
-https://arxiv.org/abs/2407.04620
-3. TRM (Tiny Recursion Model)
+[https://arxiv.org/abs/2407.04620](https://arxiv.org/pdf/2604.06169)
+
+4. TRM (Tiny Recursion Model)
 https://github.com/SamsungSAILMontreal/TinyRecursiveModels
-4. CTM (Continuous Thought Machine)
+5. CTM (Continuous Thought Machine)
 https://github.com/SakanaAI/continuous-thought-machines
-5. MambaInLlama
+6. MambaInLlama
 https://arxiv.org/abs/2408.15237
 
 5.  https://www.alphaxiv.org/ja/abs/2611.32654
