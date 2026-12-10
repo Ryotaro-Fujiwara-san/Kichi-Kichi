@@ -15,21 +15,24 @@
 ## 気になる論文
 1. Diffusion Policy
 https://arxiv.org/abs/2303.04137
-2. \pi_0 (Pi-Zero) 〜最新バージョンまで
+
+2. https://arxiv.org/pdf/2509.25373
+
+3. \pi_0 (Pi-Zero) 〜最新バージョンまで
 https://arxiv.org/abs/2410.24164
-3. UniSkill
+4. UniSkill
 https://arxiv.org/abs/2505.08787
-4. 3DFlowAction
+5. 3DFlowAction
 https://arxiv.org/abs/2506.06199
-5. HIL-SERL
+6. HIL-SERL
 https://arxiv.org/abs/2410.21845
-6. Real2Sim2Real / Active Tactile Exploration
+7. Real2Sim2Real / Active Tactile Exploration
 • PhysTwin (Real2Sim2Real for Deformable Objects): https://arxiv.org/abs/2506.17972
 • Active Tactile Exploration (Tactile-Driven Real2Sim): https://arxiv.org/abs/2409.16287
 
-7. https://arxiv.org/pdf/2502.19417
+8. https://arxiv.org/pdf/2502.19417
 
-8. [2503.00779] Phantom: Training Robots Without Robots Using Only Human Videos
+9. [2503.00779] Phantom: Training Robots Without Robots Using Only Human Videos
 
 1. Sleep
 https://arxiv.org/pdf/2606.03979
