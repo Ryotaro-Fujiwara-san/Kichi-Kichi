@@ -69,7 +69,7 @@ https://study-ai.com/generalist/
 ④2027/8月にE資格模擬試験を受けて本番に挑戦
 [JDLA E資格 問題集｜全120問【2026年版・無料】ディープラーニングエンジニア試験対策 | サキトの花](https://sakitoo.com/jdla-e-shikaku-mondaishu/)
 
-隙間時間にR検定(ロボットスペシャリスト C1を最終目標) (いつでも受講可能/自学習)
+隙間時間にR検定(ロボットスペシャリスト C1) (いつでも受講可能/自学習)
 https://robotmate-hub.com/r-certification/
 
 
