@@ -56,7 +56,7 @@ https://arxiv.org/abs/2408.15237
 
 6.  [世界モデル](https://arxiv.org/pdf/2603.19312)
    
-6.  [量子強化学習][https://sites.google.com/view/qstbrainmind/研究業績/論文-等/論文等2021年#h.4me6q0m7u088](https://research.smeai.org/quantum-reinforcement-learning-semantic-extension-symbol-grounding/)
+6.  [量子強化学習](https://research.smeai.org/quantum-reinforcement-learning-semantic-extension-symbol-grounding/)
 
 
 ## 最優先でやるもの
