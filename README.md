@@ -4,7 +4,7 @@
 
 ## 開発目標（MVP） / Development goals (MVP)
 
-⭐︎量子認知科学をモデル開発に利用できないか考える。
+
 
 熟練者の作業を三人称視点の映像と音声から学習し、自然言語によるフィードバックで技能を継続的に改善するとともに、異なるロボット間で再利用可能な形で蓄積・共有する、ロボット技能学習AIエージェント基盤の開発を目標にします。
 
@@ -56,7 +56,7 @@ https://arxiv.org/abs/2408.15237
 
 6.  [世界モデル](https://arxiv.org/pdf/2603.19312)
    
-6.  量子認知科学を応用してみる！https://sites.google.com/view/qstbrainmind/研究業績/論文-等/論文等2021年#h.4me6q0m7u088
+6.  [量子強化学習][https://sites.google.com/view/qstbrainmind/研究業績/論文-等/論文等2021年#h.4me6q0m7u088](https://research.smeai.org/quantum-reinforcement-learning-semantic-extension-symbol-grounding/)
 
 
 ## 最優先でやるもの
